@@ -1,0 +1,166 @@
+﻿Connected to MongoDB
+Total users in database: 27
+[
+  {
+    "_id": "698df821104a5892ea2965ba",
+    "name": "DHARSHANA .M",
+    "email": "dharshanamoorthy27@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "698df821104a5892ea2965bd",
+    "name": "MALAVIKA .G",
+    "email": "malavikasasi6729@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "698df821104a5892ea2965c0",
+    "name": "TEENA RACHEAL J",
+    "email": "teena343411@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "698df821104a5892ea2965c3",
+    "name": "SINDHU .R",
+    "email": "sindhuraguraman643411@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "698df821104a5892ea2965c6",
+    "name": "GETSIYAL CHRISTINA .A",
+    "email": "getsiyaljose8978@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "698df821104a5892ea2965c9",
+    "name": "YAMINI .M",
+    "email": "yaminimohan08@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "698df821104a5892ea2965cc",
+    "name": "SANDHIYA .R",
+    "email": "sandhiyakumar258@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "698df822104a5892ea2965cf",
+    "name": "SUBIKSHA .S",
+    "email": "subikshasurya26@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "698df822104a5892ea2965d2",
+    "name": "STEFFANIA .I",
+    "email": "steffaniaimmanuel29@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "698df822104a5892ea2965d5",
+    "name": "HARSHINI .S",
+    "email": "harshinisuresh28@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "698df822104a5892ea2965d8",
+    "name": "YOGITHA .V",
+    "email": "yogithavenkatasan23@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "698df822104a5892ea2965db",
+    "name": "JOY ANICA .J",
+    "email": "joyanicaajames30@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "698df822104a5892ea2965de",
+    "name": "CHARLIN MARY J",
+    "email": "charlinmaryjacob08@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "698df822104a5892ea2965e1",
+    "name": "THASLIMA .S",
+    "email": "thaslimasyed16@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "698df822104a5892ea2965e4",
+    "name": "BHAVANA .K",
+    "email": "bhavanakiran10@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "698df822104a5892ea2965e7",
+    "name": "NIVETHA ANNY. S",
+    "email": "nivethastains@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "698df822104a5892ea2965ea",
+    "name": "YASMIN .M",
+    "email": "yasminmohammad19@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "698df823104a5892ea2965ed",
+    "name": "JENNIFER CHRISTINA .J",
+    "email": "jenniferpaul329@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "698df823104a5892ea2965f0",
+    "name": "VIVEKA .D",
+    "email": "vivekadinesh6624@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "698df823104a5892ea2965f3",
+    "name": "KAVI ARASI .V",
+    "email": "kaviarasiv14@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "698df823104a5892ea2965f6",
+    "name": "SOFIYA .M",
+    "email": "sofiyamohammad29@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "698df823104a5892ea2965f9",
+    "name": "DIVYA .P",
+    "email": "divyap77746@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "698df823104a5892ea2965fc",
+    "name": "MADHU MITHA .N",
+    "email": "madhumithanivas29@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "698df823104a5892ea2965ff",
+    "name": "POOJITHA SREE .R",
+    "email": "poojithasreeerajadhurai31@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "698df823104a5892ea296602",
+    "name": "JASMINE .M",
+    "email": "jasminemarks03@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "698ea16cd5949faf518174d9",
+    "name": "Vaishali S",
+    "email": "vaishalisri3105@gmail.com",
+    "role": "user"
+  },
+  {
+    "_id": "699351522572857200ee6417",
+    "name": "Sangeetha",
+    "email": "sangeetha171023@gmail.com",
+    "role": "user"
+  }
+]

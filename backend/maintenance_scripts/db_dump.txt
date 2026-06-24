@@ -1,0 +1,38 @@
+﻿Connecting to mongodb://localhost:27017/scholarship-finder
+Connected to MongoDB
+--- Admins ---
+ID: 698e07665c9404d902085265, Name: System Administrator, Email: yuvaranilingam48@gmail.com, Role: admin
+--- Providers ---
+ID: 698d650d82d153109c93ca0f, Name: Yuvarani, Email: d76411927@gmail.com, Role: provider
+ID: 698df823104a5892ea296605, Name: Women Trust Help, Email: womentrusthelp6778@gmail.com, Role: provider
+ID: 698df824104a5892ea296608, Name: Govt Education, Email: govteducation542@gmail.com, Role: provider
+ID: 698df824104a5892ea29660b, Name: Higher Studies Trust, Email: higherstudies67@gmail.com, Role: provider
+ID: 698eb3ded5949faf51817526, Name: Raji, Email: rajeshwarir@saec.ac.in, Role: provider
+--- Users ---
+ID: 697c4236f8be58d49d75eda3, Name: Mahalakshmi, Email: d76411927@gmail.com, Role: provider
+ID: 698df821104a5892ea2965ba, Name: DHARSHANA .M, Email: dharshanamoorthy27@gmail.com, Role: user
+ID: 698df821104a5892ea2965bd, Name: MALAVIKA .G, Email: malavikasasi6729@gmail.com, Role: user
+ID: 698df821104a5892ea2965c0, Name: TEENA RACHEAL J, Email: teena343411@gmail.com, Role: user
+ID: 698df821104a5892ea2965c3, Name: SINDHU .R, Email: sindhuraguraman643411@gmail.com, Role: user
+ID: 698df821104a5892ea2965c6, Name: GETSIYAL CHRISTINA .A, Email: getsiyaljose8978@gmail.com, Role: user
+ID: 698df821104a5892ea2965c9, Name: YAMINI .M, Email: yaminimohan08@gmail.com, Role: user
+ID: 698df821104a5892ea2965cc, Name: SANDHIYA .R, Email: sandhiyakumar258@gmail.com, Role: user
+ID: 698df822104a5892ea2965cf, Name: SUBIKSHA .S, Email: subikshasurya26@gmail.com, Role: user
+ID: 698df822104a5892ea2965d2, Name: STEFFANIA .I, Email: steffaniaimmanuel29@gmail.com, Role: user
+ID: 698df822104a5892ea2965d5, Name: HARSHINI .S, Email: harshinisuresh28@gmail.com, Role: user
+ID: 698df822104a5892ea2965d8, Name: YOGITHA .V, Email: yogithavenkatasan23@gmail.com, Role: user
+ID: 698df822104a5892ea2965db, Name: JOY ANICA .J, Email: joyanicaajames30@gmail.com, Role: user
+ID: 698df822104a5892ea2965de, Name: CHARLIN MARY J, Email: charlinmaryjacob08@gmail.com, Role: user
+ID: 698df822104a5892ea2965e1, Name: THASLIMA .S, Email: thaslimasyed16@gmail.com, Role: user
+ID: 698df822104a5892ea2965e4, Name: BHAVANA .K, Email: bhavanakiran10@gmail.com, Role: user
+ID: 698df822104a5892ea2965e7, Name: NIVETHA ANNY. S, Email: nivethastains@gmail.com, Role: user
+ID: 698df822104a5892ea2965ea, Name: YASMIN .M, Email: yasminmohammad19@gmail.com, Role: user
+ID: 698df823104a5892ea2965ed, Name: JENNIFER CHRISTINA .J, Email: jenniferpaul329@gmail.com, Role: user
+ID: 698df823104a5892ea2965f0, Name: VIVEKA .D, Email: vivekadinesh6624@gmail.com, Role: user
+ID: 698df823104a5892ea2965f3, Name: KAVI ARASI .V, Email: kaviarasiv14@gmail.com, Role: user
+ID: 698df823104a5892ea2965f6, Name: SOFIYA .M, Email: sofiyamohammad29@gmail.com, Role: user
+ID: 698df823104a5892ea2965f9, Name: DIVYA .P, Email: divyap77746@gmail.com, Role: user
+ID: 698df823104a5892ea2965fc, Name: MADHU MITHA .N, Email: madhumithanivas29@gmail.com, Role: user
+ID: 698df823104a5892ea2965ff, Name: POOJITHA SREE .R, Email: poojithasreeerajadhurai31@gmail.com, Role: user
+ID: 698df823104a5892ea296602, Name: JASMINE .M, Email: jasminemarks03@gmail.com, Role: user
+ID: 698ea16cd5949faf518174d9, Name: Vaishali S, Email: vaishalisri3105@gmail.com, Role: user

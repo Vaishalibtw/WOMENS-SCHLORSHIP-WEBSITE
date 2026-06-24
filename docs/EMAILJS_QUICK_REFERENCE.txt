@@ -1,0 +1,120 @@
+╔═══════════════════════════════════════════════════════════════╗
+║           EMAIL.JS QUICK FIX GUIDE                            ║
+║           Women Scholarship Finder                            ║
+╠═══════════════════════════════════════════════════════════════╣
+║                                                               ║
+║  🔴 ERROR: "The recipients address is empty" (422)            ║
+║                                                               ║
+║  ✅ SOLUTION:                                                 ║
+║                                                               ║
+║  1. Go to: https://dashboard.emailjs.com/                     ║
+║                                                               ║
+║  2. Click "Email Templates" in sidebar                        ║
+║                                                               ║
+║  3. Click on template: template_xm7eo8h                       ║
+║                                                               ║
+║  4. Find "To email" field                                     ║
+║                                                               ║
+║  5. Change it to:  {{user_email}}                             ║
+║     (EXACTLY like this with {{ and }})                        ║
+║                                                               ║
+║  6. Click "Save"                                              ║
+║                                                               ║
+║  7. Test again in your app                                    ║
+║                                                               ║
+╠═══════════════════════════════════════════════════════════════╣
+║  YOUR CREDENTIALS:                                            ║
+╠═══════════════════════════════════════════════════════════════╣
+║  Service ID:     service_qgtd9ts                              ║
+║  Template ID:    template_xm7eo8h                             ║
+║  Public Key:     lLPk2dZUpBzgR9IoR                            ║
+╠═══════════════════════════════════════════════════════════════╣
+║  TEMPLATE MUST HAVE IN "TO EMAIL" FIELD:                      ║
+╠═══════════════════════════════════════════════════════════════╣
+║                                                               ║
+║    {{user_email}}                                             ║
+║                                                               ║
+╠═══════════════════════════════════════════════════════════════╣
+║  TEMPLATE VARIABLES (use in email body):                      ║
+╠═══════════════════════════════════════════════════════════════╣
+║  {{user_name}}    - Name of the user                          ║
+║  {{reset_link}}   - Password reset URL                        ║
+║  {{from_name}}    - Application name                          ║
+╠═══════════════════════════════════════════════════════════════╣
+║  WHAT THE CODE NOW DOES:                                      ║
+╠═══════════════════════════════════════════════════════════════╣
+║  ✅ Validates email format before sending                     ║
+║  ✅ Gets reset token from backend                             ║
+║  ✅ Sends email via EmailJS                                   ║
+║  ✅ Works for Users, Providers, and Admins                    ║
+║  ✅ Shows detailed error messages                             ║
+║  ✅ Logs all steps in browser console                         ║
+╠═══════════════════════════════════════════════════════════════╣
+║  TESTING:                                                     ║
+╠═══════════════════════════════════════════════════════════════╣
+║  1. Open: http://localhost:3000/forgot-password               ║
+║  2. Enter your email                                          ║
+║  3. Click "Send Reset Instructions"                           ║
+║  4. Check browser console (F12) for logs                      ║
+║  5. Check your email (and spam folder!)                       ║
+╠═══════════════════════════════════════════════════════════════╣
+║  IF STILL NOT WORKING:                                        ║
+╠═══════════════════════════════════════════════════════════════╣
+║  • Check EmailJS dashboard → Email Templates                  ║
+║  • Verify "To email" field shows: {{user_email}}              ║
+║  • Check EmailJS dashboard → Email Services                   ║
+║  • Verify service is connected and active                     ║
+║  • Check browser console for specific error                   ║
+║  • Try with a different email address                         ║
+╠═══════════════════════════════════════════════════════════════╣
+║  CONSOLE LOGS TO WATCH FOR:                                   ║
+╠═══════════════════════════════════════════════════════════════╣
+║  ✅ "Step 1: Requesting reset token from backend..."          ║
+║  ✅ "Backend response: {...}"                                 ║
+║  ✅ "Step 2: Preparing to send email via EmailJS..."          ║
+║  ✅ "EmailJS Configuration: {...}"                            ║
+║  ✅ "Sending email with params: {...}"                        ║
+║  ✅ "✅ Email sent successfully!"                              ║
+║                                                               ║
+║  ❌ If you see: "recipients address is empty"                 ║
+║     → Fix the template "To email" field in EmailJS!           ║
+╚═══════════════════════════════════════════════════════════════╝
+
+                    📧 EMAIL TEMPLATE EXAMPLE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+To: {{user_email}}
+From: Women Scholarship Finder
+Subject: Password Reset Request - Women Scholarship Finder
+
+Hello {{user_name}},
+
+You requested to reset your password for Women Scholarship Finder.
+
+Click here to reset your password:
+{{reset_link}}
+
+⏱️ This link will expire in 10 minutes.
+
+If you didn't request this, please ignore this email.
+
+Best regards,
+{{from_name}}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+                      🎯 QUICK CHECKLIST
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+□ Updated ForgotPassword.js code (DONE ✅)
+□ Created emailjsConfig.js (DONE ✅)
+□ Logged into EmailJS dashboard
+□ Found template: template_xm7eo8h
+□ Set "To email" to: {{user_email}}
+□ Saved the template
+□ Tested with real email address
+□ Received reset password email
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Need more help? Check: EMAILJS_SETUP_GUIDE.md

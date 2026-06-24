@@ -1,0 +1,9 @@
+﻿Connected to MongoDB
+Searching for user with email: dharshanamoorthy27@gmail.com
+USER_FOUND_IN_USER_COLLECTION
+Email: dharshanamoorthy27@gmail.com
+Role: user
+Is Blocked: false
+Password Present: true
+USER_NOT_FOUND_IN_PROVIDER_COLLECTION
+USER_NOT_FOUND_IN_ADMIN_COLLECTION
